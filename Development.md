@@ -1,3 +1,5 @@
+To build the application: `gradlew stage`
+
 To boot the application in a local environment, it's necessary to define the necessary environment variables.
 
 As such, you can define those variables in the system, manually or by other means, and boot up like a normal java application.
